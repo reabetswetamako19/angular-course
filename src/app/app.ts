@@ -8,5 +8,5 @@ import { RouterOutlet } from '@angular/router';
   templateUrl: './app.html',
 })
 export class App {
-  protected readonly title = signal('angular-course');
+  protected readonly title = signal('angular-course deep dive');
 }
